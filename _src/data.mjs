@@ -6,7 +6,7 @@
 
 export const site = {
   // Change this to your real domain once deployed (no trailing slash).
-  url: "https://amadicedar.vercel.app",
+  url: "https://cedar-amadi.vercel.app",
   lang: "en",
   themeLight: "#FBE3EE",
   themeDark: "#1C0A14",

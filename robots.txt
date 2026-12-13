@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_src/
 
-Sitemap: https://amadicedar.vercel.app/sitemap.xml
+Sitemap: https://cedar-amadi.vercel.app/sitemap.xml
